@@ -513,6 +513,21 @@ details.fold summary:hover .tt{color:var(--brass-hi);}
 .kw-card:nth-child(3n)::before{color:var(--rose);}
 @media (max-width:860px){.kw-grid{grid-template-columns:1fr;gap:12px;}.kw-card{padding:24px 18px 16px;}.kw-card blockquote{font-size:16.5px;}}
 .cur-card .fname{overflow-wrap:anywhere;}
+/* 2026-11-27 追加：いただいた言葉を曲ごとに・紹介してくださった方々を種類ごとに */
+.kw-song,.cur-h{margin:26px auto 14px;text-align:center;font-family:'Shippori Mincho B1',serif;font-weight:600;font-size:15px;letter-spacing:.16em;color:var(--ivory);}
+.kw-song::before,.cur-h::before{content:"♪ ";color:var(--brass);}
+.kw-song .latin,.cur-h .latin{display:block;margin-top:2px;font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:400;font-size:13px;letter-spacing:.24em;color:var(--moon);}
+.fold-body .kw-song:first-child{margin-top:8px;}
+.cur-h{font-size:14px;margin:22px auto 12px;}
+.cur-h::before{content:"";}
+.kw-card blockquote:lang(ja){font-family:'Shippori Mincho B1',serif;font-style:normal;font-size:16.5px;line-height:1.9;letter-spacing:.04em;}
+.kw-card .kw-note{margin:0;font-size:12.5px;line-height:1.8;color:var(--ivory-dim);}
+.kw-card .kw-note .en-line{display:block;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:14px;color:var(--moon);}
+.kw-card figcaption .song + .song{margin-top:6px;}
+.cur-card .songs a{text-decoration:none;color:inherit;}
+.cur-card .songs a:hover i{color:var(--brass-hi);border-color:var(--line-brass);}
+.cur-card .songs i,.kw-card figcaption .song,.font-card .use{word-break:keep-all;}
+.kw-card figcaption .kind{display:inline-block;}
 @media (max-width:860px){.cur-card .smp.cur-name{font-size:19px;min-height:44px;}.cur-card .fname{font-size:13.5px;}}
 footer{margin-top:90px;text-align:center;color:var(--ivory-dim);font-size:12px;letter-spacing:.14em;}
 footer .ornament{margin-bottom:18px;}
@@ -1207,6 +1222,7 @@ a:focus-visible,summary:focus-visible{outline:2px solid var(--brass);outline-off
         <span class="chev" aria-hidden="true"></span>
       </summary>
       <div class="fold-body">
+        <h4 class="kw-song">藍色エクリプス<span class="latin">Indigo Eclipse</span></h4>
         <div class="kw-grid">
         <figure class="kw-card reveal">
           <blockquote lang="en">This track is so delicate yet full of emotion and charm. I absolutely fell in love with the singer’s tone and voice.</blockquote>
@@ -1221,7 +1237,7 @@ a:focus-visible,summary:focus-visible{outline:2px solid var(--brass);outline-off
         <figure class="kw-card reveal wide">
           <blockquote lang="en">This track has a unique musical touch — very good ambiance and harmony. It's a deep track with lots of personality, we really love it!</blockquote>
           <p class="tr">独特の音楽の手ざわりがあり、雰囲気も和声もとてもいい。個性あふれる深い曲で、本当に大好きです！</p>
-          <figcaption><b>Tal &amp; Tal</b><span class="kind">プレイリスト</span><span class="song">藍色エクリプス feat. GUMI</span></figcaption>
+          <figcaption><b>Tal &amp; Tal</b><span class="kind">プレイリスト</span><span class="song">藍色エクリプス feat. GUMI</span><span class="song">レインボー★<wbr>ユニコーン♪ feat. GUMI &amp; 小春六花</span></figcaption>
         </figure>
         <figure class="kw-card reveal">
           <blockquote lang="en">“Indigo Eclipse” sounds like an indie J-pop bittersweet reflection on memories that refuse to fade…</blockquote>
@@ -1243,6 +1259,69 @@ a:focus-visible,summary:focus-visible{outline:2px solid var(--brass);outline-off
             <p class="tr">番組にお迎えできて、うれしいです。</p>
             <figcaption><b>Ejazz Radio</b><span class="kind">ラジオ</span><span class="song">藍色エクリプス feat. GUMI</span></figcaption>
           </figure>
+        <figure class="kw-card reveal">
+          <blockquote lang="en">I’m glad to have the chance to listen to some great recent pop music from your country.</blockquote>
+          <p class="tr">あなたの国の、すばらしい最近のポップ音楽を聴く機会をもらえて、うれしいです。</p>
+          <figcaption><b>Zonagirante.com</b><span class="kind">メディア・プレイリスト</span><span class="song">藍色エクリプス feat. GUMI</span></figcaption>
+        </figure>
+        <figure class="kw-card reveal">
+          <blockquote lang="en">Your voice is very unique and really makes the song stand out, along with its distinctive vibe. Excellent work!</blockquote>
+          <p class="tr">声がとても個性的で、独特の雰囲気とともに、曲をくっきり際立たせています。すばらしい仕事です！</p>
+          <figcaption><b>oficialTUNE</b><span class="kind">プレイリスト</span><span class="song">藍色エクリプス feat. GUMI</span></figcaption>
+        </figure>
+        </div>
+        <h4 class="kw-song">レインボー★ユニコーン♪<span class="latin">Rainbow Unicorn</span></h4>
+        <div class="kw-grid">
+        <figure class="kw-card reveal">
+          <blockquote lang="en">I really like this song! It’s so great to hear! Well done!</blockquote>
+          <p class="tr">この曲、本当に好きです！ 聴けてとてもうれしい！ よくできました！</p>
+          <figcaption><b>Pacote Pop</b><span class="kind">プレイリスト</span><span class="song">レインボー★<wbr>ユニコーン♪ feat. GUMI &amp; 小春六花</span></figcaption>
+        </figure>
+        <figure class="kw-card reveal">
+          <blockquote lang="pt">“Rainbow Unicorn” é colorida, envolvente e conceitualmente mais ambiciosa do que sua primeira impressão sugere, encontrando no contraste entre fantasia e reflexão sua assinatura mais interessante.</blockquote>
+          <p class="tr">色彩豊かで引き込まれ、第一印象が示すよりも概念的にずっと野心的な曲。ファンタジーと内省の対比のなかに、いちばん興味深い持ち味を見いだしている。</p>
+          <figcaption><b>Nosso Som</b><span class="kind">メディア・記事</span><span class="song">レインボー★<wbr>ユニコーン♪ feat. GUMI &amp; 小春六花</span></figcaption>
+        </figure>
+        <figure class="kw-card reveal wide">
+          <blockquote lang="ja">日本のポピュラー音楽から強い影響を受けた、若々しいリズムを持つ、際立ったポップ・メロディ。全体的にエレクトリックなサウンドが特徴で、複雑なリズムや、まるでライブ演奏のような背景の拍手音が際立っている。非常に良い。</blockquote>
+          <p class="kw-note">💌 海外から、日本語で言葉を届けてくださいました。ありがとうございます！<span class="en-line">Written in Japanese for us — thank you so much!</span></p>
+          <figcaption><b>Indie Galicia</b><span class="kind">メディア（Instagram）</span><span class="song">レインボー★<wbr>ユニコーン♪ feat. GUMI &amp; 小春六花</span></figcaption>
+        </figure>
+        <figure class="kw-card reveal">
+          <blockquote lang="en">I really like the vibe and how fun and enjoyable your songs are. Excellent work!</blockquote>
+          <p class="tr">雰囲気と、あなたの曲の楽しさ・心地よさが、本当に好きです。すばらしい仕事です！</p>
+          <figcaption><b>oficialTUNE</b><span class="kind">プレイリスト</span><span class="song">レインボー★<wbr>ユニコーン♪ feat. GUMI &amp; 小春六花</span></figcaption>
+        </figure>
+        <figure class="kw-card reveal">
+          <blockquote lang="en">“Rainbow Unicorn (feat. GUMI &amp; Koharu Rikka)” presents a colorful and imaginative artistic concept that brings together fantasy imagery and the creative possibilities of contemporary vocal synthesis.</blockquote>
+          <p class="tr">ファンタジーのイメージと、現代の歌声合成の創造的な可能性を結びつけた、色彩豊かで想像力に満ちた芸術的コンセプトを示しています。</p>
+          <figcaption><b>MUSIC MEDIA</b><span class="kind">メディア・プレイリスト</span><span class="song">レインボー★<wbr>ユニコーン♪ feat. GUMI &amp; 小春六花</span></figcaption>
+        </figure>
+        <figure class="kw-card reveal wide">
+          <blockquote lang="en">The care put into the arrangements, the clarity of the production, and the overall balance are striking—the track is dynamic, catchy, and flows completely naturally from start to finish.</blockquote>
+          <p class="tr">アレンジへの心配り、プロダクションの明瞭さ、全体のバランスが際立っている。躍動的でキャッチーで、最初から最後まで、まったく自然に流れていく。</p>
+          <figcaption><b>Voltaje Music</b><span class="kind">ラジオ・プレイリスト</span><span class="song">レインボー★<wbr>ユニコーン♪ feat. GUMI &amp; 小春六花</span></figcaption>
+        </figure>
+        <figure class="kw-card reveal">
+          <blockquote lang="en">Really so nice and sweet voice texture and melody, I like it so much, so nice song :)</blockquote>
+          <p class="tr">声の質感とメロディーが、本当に素敵で甘い。とても気に入りました。素敵な曲ですね。</p>
+          <figcaption><b>David Campoy（We Love Asere）</b><span class="kind">レーベル・プレイリスト</span><span class="song">レインボー★<wbr>ユニコーン♪ feat. GUMI &amp; 小春六花</span></figcaption>
+        </figure>
+        <figure class="kw-card reveal">
+          <blockquote lang="id">Wohooo! Rainbow Unicorn melompat sejak ketukan pertama dan tak mau turun lagi.</blockquote>
+          <p class="tr">ワッホー！ 最初の拍から飛び跳ねて、もう降りてこない。</p>
+          <figcaption><b>ParaPOP</b><span class="kind">ブログ</span><span class="song">レインボー★<wbr>ユニコーン♪ feat. GUMI &amp; 小春六花</span></figcaption>
+        </figure>
+        <figure class="kw-card reveal">
+          <blockquote lang="en">This sounds like the soundtrack to a charming and fun manga series. The vocals are something new to me and different from what I’m used to hearing. I like that.</blockquote>
+          <p class="tr">かわいらしく楽しいマンガのシリーズのサウンドトラックのよう。歌声は私にとって新しく、ふだん聴いているものと違う。そこが好きです。</p>
+          <figcaption><b>Zonagirante.com</b><span class="kind">メディア・プレイリスト</span><span class="song">レインボー★<wbr>ユニコーン♪ feat. GUMI &amp; 小春六花</span></figcaption>
+        </figure>
+        <figure class="kw-card reveal">
+          <blockquote lang="es">La voz de la artista brilla. Tiene una fusion de sonidos muy interesante. La propuesta esta muy bien lograda y producida. La letra es un 10. Es un exito.</blockquote>
+          <p class="tr">アーティストの声が輝いている。とても面白い音の融合がある。よく練られ、よく作り込まれた作品。歌詞は10点満点。ヒット作だ。</p>
+          <figcaption><b>Radio Click Digital</b><span class="kind">ラジオ・記事</span><span class="song">レインボー★<wbr>ユニコーン♪ feat. GUMI &amp; 小春六花</span></figcaption>
+        </figure>
         </div>
         <p class="kw-thanks"><span class="ph">聴いてくださった皆さま、</span><span class="ph">温かいお言葉を</span><span class="ph">本当にありがとうございました。</span><br><span class="ph">この言葉に恥じないよう、</span><span class="ph">これからもよい曲を</span><span class="ph">作っていきます。</span><span class="en-line">To everyone who listened and shared these kind words — thank you so much.<br>I'll keep working to write music that lives up to them.</span><span class="sig">— Luminote</span></p>
       </div>
@@ -1250,6 +1329,7 @@ a:focus-visible,summary:focus-visible{outline:2px solid var(--brass);outline-off
 
     <h3 class="thanks-h">紹介してくださった方々<span class="latin">Curators &amp; Media</span></h3>
     <p class="thanks-sub">Luminote の曲を、ラジオやブログ、プレイリストで紹介してくださった皆さまです。心から感謝いたします。<span class="en-line">With heartfelt thanks to the curators and media who shared Luminote's music.</span></p>
+    <h4 class="cur-h">ラジオ<span class="latin">Radio</span></h4>
     <div class="font-grid cur-grid">
       <a class="font-card cur-card reveal" href="http://radio.ejazzug.com/" target="_blank" rel="noopener">
         <span class="use">ラジオ</span>
@@ -1257,17 +1337,65 @@ a:focus-visible,summary:focus-visible{outline:2px solid var(--brass);outline-off
         <span class="fname">Ejazz Mix Show</span>
         <span class="songs"><i>藍色エクリプス</i></span>
       </a>
-      <a class="font-card cur-card reveal" href="https://parapop.net/luminote-indigo-eclipse-feat-gumi/" target="_blank" rel="noopener">
+      <a class="font-card cur-card reveal" href="https://open.spotify.com/playlist/5EEGiDNFMJIRcXiWDhDjTX" target="_blank" rel="noopener">
+        <span class="use">ラジオ局</span>
+        <span class="smp cur-name">KOL HASHFELA 1036FM</span>
+        <span class="fname">NEW HITS 103.6FM</span>
+        <span class="songs"><i>レインボー★<wbr>ユニコーン♪</i></span>
+      </a>
+      <a class="font-card cur-card reveal" href="https://open.spotify.com/playlist/3chFSZTR9n4FAHQUzRIxoF" target="_blank" rel="noopener">
+        <span class="use">ラジオ・<wbr>プレイリスト</span>
+        <span class="smp cur-name">Voltaje Music</span>
+        <span class="fname">Playlist de artistas Groover</span>
+        <span class="songs"><i>レインボー★<wbr>ユニコーン♪</i></span>
+      </a>
+    </div>
+    <h4 class="cur-h">ブログ・メディア<span class="latin">Blogs &amp; Media</span></h4>
+    <div class="font-grid cur-grid">
+      <div class="font-card cur-card reveal">
         <span class="use">ブログ</span>
         <span class="smp cur-name">ParaPOP</span>
         <span class="fname">紹介記事 ・ Article</span>
-        <span class="songs"><i>藍色エクリプス</i></span>
+        <span class="songs"><a href="https://parapop.net/luminote-indigo-eclipse-feat-gumi/" target="_blank" rel="noopener"><i>藍色エクリプス</i></a><a href="https://parapop.net/luminote-rainbow-unicorn-feat-gumi-koharu-rikka/" target="_blank" rel="noopener"><i>レインボー★<wbr>ユニコーン♪</i></a></span>
+      </div>
+      <a class="font-card cur-card reveal" href="https://www.portalnossosom.com.br/post/luminote-mistura-fantasia-filosofia-e-j-pop-em-rainbow-unicorn-ao-lado-de-gumi-e-koharu-rikka" target="_blank" rel="noopener">
+        <span class="use">メディア</span>
+        <span class="smp cur-name">Nosso Som</span>
+        <span class="fname">紹介記事 ・ Article</span>
+        <span class="songs"><i>レインボー★<wbr>ユニコーン♪</i></span>
       </a>
+      <a class="font-card cur-card reveal" href="https://freim.tv/jonah-roth-luminote-y-the-mung-brothers-folk-pop-j-pop-y-guitarras-contagiosas/" target="_blank" rel="noopener">
+        <span class="use">メディア</span>
+        <span class="smp cur-name">Freim TV</span>
+        <span class="fname">紹介記事 ・ Article</span>
+        <span class="songs"><i>レインボー★<wbr>ユニコーン♪</i></span>
+      </a>
+      <a class="font-card cur-card reveal" href="https://www.instagram.com/indiegalicia/" target="_blank" rel="noopener">
+        <span class="use">メディア</span>
+        <span class="smp cur-name">Indie Galicia</span>
+        <span class="fname">Instagram</span>
+        <span class="songs"><i>レインボー★<wbr>ユニコーン♪</i></span>
+      </a>
+      <a class="font-card cur-card reveal" href="https://musicmediamadrid.com" target="_blank" rel="noopener">
+        <span class="use">メディア</span>
+        <span class="smp cur-name">MUSIC MEDIA</span>
+        <span class="fname">The Best Music Of The Week</span>
+        <span class="songs"><i>レインボー★<wbr>ユニコーン♪</i></span>
+      </a>
+      <a class="font-card cur-card reveal" href="https://open.spotify.com/playlist/507IxZmTFrf2oU7eY0PPUl" target="_blank" rel="noopener">
+        <span class="use">メディア</span>
+        <span class="smp cur-name">Zonagirante<wbr>.com</span>
+        <span class="fname">Sonidos novedosos</span>
+        <span class="songs"><i>藍色エクリプス</i><i>レインボー★<wbr>ユニコーン♪</i></span>
+      </a>
+    </div>
+    <h4 class="cur-h">プレイリスト<span class="latin">Playlists</span></h4>
+    <div class="font-grid cur-grid">
       <a class="font-card cur-card reveal" href="https://open.spotify.com/playlist/3bmn7jZodchlsoMfyB9G1Z" target="_blank" rel="noopener">
         <span class="use">プレイリスト</span>
         <span class="smp cur-name">Dreams studio</span>
         <span class="fname">Tokyo to Paris: J-Pop x French Rap Vibes</span>
-        <span class="songs"><i>藍色エクリプス</i></span>
+        <span class="songs"><i>藍色エクリプス</i><i>レインボー★<wbr>ユニコーン♪</i></span>
       </a>
       <a class="font-card cur-card reveal" href="https://open.spotify.com/playlist/1bRtpsjtEhPfS4vRZLk860" target="_blank" rel="noopener">
         <span class="use">プレイリスト</span>
@@ -1279,13 +1407,31 @@ a:focus-visible,summary:focus-visible{outline:2px solid var(--brass);outline-off
         <span class="use">プレイリスト</span>
         <span class="smp cur-name">oficialTUNE</span>
         <span class="fname">TUNE Mood</span>
+        <span class="songs"><i>藍色エクリプス</i><i>レインボー★<wbr>ユニコーン♪</i></span>
+      </a>
+      <a class="font-card cur-card reveal" href="https://open.spotify.com/playlist/0y8wPHCMVZ6JQWpzUzqeCI" target="_blank" rel="noopener">
+        <span class="use">プレイリスト</span>
+        <span class="smp cur-name">Cold nights</span>
+        <span class="fname">Cold Nights</span>
         <span class="songs"><i>藍色エクリプス</i></span>
       </a>
-      <a class="font-card cur-card reveal" href="https://open.spotify.com/playlist/507IxZmTFrf2oU7eY0PPUl" target="_blank" rel="noopener">
-        <span class="use">メディア</span>
-        <span class="smp cur-name">Zonagirante<wbr>.com</span>
-        <span class="fname">Sonidos novedosos</span>
-        <span class="songs"><i>藍色エクリプス</i></span>
+      <a class="font-card cur-card reveal" href="https://open.spotify.com/playlist/0khLoZUJi3eHECFJ2N7FjU" target="_blank" rel="noopener">
+        <span class="use">プレイリスト</span>
+        <span class="smp cur-name">Tal &amp; Tal</span>
+        <span class="fname">Groover Artists</span>
+        <span class="songs"><i>藍色エクリプス</i><i>レインボー★<wbr>ユニコーン♪</i></span>
+      </a>
+      <a class="font-card cur-card reveal" href="https://open.spotify.com/playlist/7uT88BcakQgAW7YSI6bXrM" target="_blank" rel="noopener">
+        <span class="use">プレイリスト</span>
+        <span class="smp cur-name">Pacote Pop</span>
+        <span class="fname">Pacote Pop</span>
+        <span class="songs"><i>レインボー★<wbr>ユニコーン♪</i></span>
+      </a>
+      <a class="font-card cur-card reveal" href="https://open.spotify.com/playlist/0DHHn1bydaAP6tod8leYBu" target="_blank" rel="noopener">
+        <span class="use">プレイリスト</span>
+        <span class="smp cur-name">David Campoy</span>
+        <span class="fname">GOOD VIBES ONLY / Sólo buenas Vibras</span>
+        <span class="songs"><i>レインボー★<wbr>ユニコーン♪</i></span>
       </a>
     </div>
   </section>
