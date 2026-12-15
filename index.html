@@ -225,9 +225,10 @@ nav.inline a:hover,nav.inline a:focus-visible{color:var(--brass-hi);background:r
   border:1px dashed rgba(217,179,108,.28);animation:rot 80s linear infinite;}
 .jacket-ring.r2{inset:-11%;border:1px solid rgba(168,194,232,.14);animation-duration:120s;animation-direction:reverse;}
 @keyframes rot{to{transform:rotate(360deg);}}
-.jacket{position:relative;width:100%;height:100%;border-radius:6px;overflow:hidden;
+.jacket{display:block;transition:box-shadow .3s ease;position:relative;width:100%;height:100%;border-radius:6px;overflow:hidden;
   box-shadow:0 26px 60px rgba(0,0,0,.55),0 0 0 1px rgba(243,217,162,.35),0 0 60px rgba(168,194,232,.18);
   animation:float 7.5s ease-in-out infinite;will-change:transform;}
+.jacket:is(:hover,:focus-visible){box-shadow:0 26px 60px rgba(0,0,0,.55),0 0 0 1px rgba(243,217,162,.7),0 0 68px rgba(168,194,232,.34);}
 .jacket img{width:100%;height:100%;object-fit:cover;}
 .jacket::after{ /* 紙の上を光がすべる */
   content:"";position:absolute;inset:0;pointer-events:none;
@@ -939,7 +940,7 @@ a:focus-visible,summary:focus-visible{outline:2px solid var(--brass);outline-off
       <div class="jacket-halo" aria-hidden="true"></div>
       <div class="jacket-ring" aria-hidden="true"></div>
       <div class="jacket-ring r2" aria-hidden="true"></div>
-      <div class="jacket" id="jacket"><img src="img/a-dancing-star-at-christmas.jpg" alt="星踊るクリスマス ジャケット" width="3000" height="3000"></div>
+      <a class="jacket" id="jacket" href="/a-dancing-star-at-christmas/"><img src="img/a-dancing-star-at-christmas.jpg" alt="星踊るクリスマス（曲のページへ）" width="3000" height="3000"></a>
     </div>
     <div class="rel-info">
       <div class="eyebrow">NEW SINGLE</div>
