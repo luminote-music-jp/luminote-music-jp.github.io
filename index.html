@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<meta name="description" content="Luminote 公式サイト。新曲「弾ける衝動」（11月28日配信開始）と「星踊るクリスマス」（12月7日配信）、新着情報、ディスコグラフィ、歌詞、プロフィール、オフボーカル音源の配布、仕事のご連絡先。">
+<meta name="description" content="Luminote 公式サイト。新曲「星踊るクリスマス」（12月7日配信開始）、新着情報、ディスコグラフィ、歌詞、プロフィール、オフボーカル音源の配布、仕事のご連絡先。">
 <meta name="theme-color" content="#171320">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23171320'/%3E%3Cellipse cx='25' cy='45' rx='9.5' ry='7' transform='rotate(-22 25 45)' fill='%23F3D9A2'/%3E%3Crect x='31.5' y='12' width='3.6' height='33' rx='1.5' fill='%23F3D9A2'/%3E%3Cpath d='M35 12c4 7 13 9 11 21c-1-6-6-9-11-10z' fill='%23A8C2E8'/%3E%3C/svg%3E">
 <meta name="google-site-verification" content="H66uUlFwhdFOo1drVtkb-xWd4UY0BC_QED33kcQ3Uac" />
@@ -13,12 +13,12 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Luminote">
 <meta property="og:title" content="Luminote | 公式サイト">
-<meta property="og:description" content="作詞・作曲・編曲 Luminote（ルミノート）の公式サイト。新曲「弾ける衝動」配信中。">
+<meta property="og:description" content="作詞・作曲・編曲 Luminote（ルミノート）の公式サイト。新曲「星踊るクリスマス」配信中。">
 <meta property="og:url" content="https://luminote-music.com/">
-<meta property="og:image" content="https://luminote-music.com/img/erumpe-stella.jpg">
-<meta property="og:image:width" content="1000">
-<meta property="og:image:height" content="1000">
-<meta property="og:image:alt" content="弾ける衝動 のジャケット">
+<meta property="og:image" content="https://luminote-music.com/img/a-dancing-star-at-christmas.jpg">
+<meta property="og:image:width" content="3000">
+<meta property="og:image:height" content="3000">
+<meta property="og:image:alt" content="星踊るクリスマス のジャケット">
 <meta property="og:locale" content="ja_JP">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:site" content="@luminote_music">
@@ -325,7 +325,9 @@ h2.sec .en{display:block;font-family:'Cormorant Garamond',serif;font-size:13px;l
 h2.sec + .ornament{margin:14px auto 34px;}
 
 /* ---- ディスコグラフィ（棚） ---- */
-.shelf{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px;}
+.shelf{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;}
+.slot{min-width:0;overflow-wrap:anywhere;}
+.reveal.d4{transition-delay:.48s;}
 .slot{position:relative;text-align:center;}
 .slot .cover{position:relative;aspect-ratio:1/1;border-radius:8px;overflow:hidden;
   border:1px solid var(--line);transition:transform .5s cubic-bezier(.2,.7,.2,1),box-shadow .5s;}
@@ -556,7 +558,6 @@ a:focus-visible,summary:focus-visible{outline:2px solid var(--brass);outline-off
   .cta,.dsp{justify-content:center;}
   .frame{padding:34px 20px;}
   .shelf{grid-template-columns:1fr 1fr;gap:22px 14px;max-width:420px;margin:0 auto;}
-  .shelf .slot:first-child{grid-column:1 / -1;max-width:300px;margin:0 auto;width:100%;}
   .slot .cover.empty .q{font-size:34px;}
   .slot .cover.empty .cs{font-size:14px;}
   .profile{grid-template-columns:1fr;gap:30px;}
@@ -575,6 +576,7 @@ a:focus-visible,summary:focus-visible{outline:2px solid var(--brass);outline-off
 }
 @media (max-width:420px){
   .cd .n{font-size:28px;}
+  .rel-title{font-size:clamp(24px,7.4vw,30px);letter-spacing:.06em;}
   .countdown{gap:7px;}
   .btn{padding:12px 22px;font-size:13px;}
 }
@@ -680,6 +682,7 @@ a:focus-visible,summary:focus-visible{outline:2px solid var(--brass);outline-off
 @media(max-width:640px){.lyrics .ly-en .stanza{font-size:17px;}.lyrics .ly-ro .stanza{font-size:14px;}.lyrics .ly-switch{gap:6px;}.lyrics .ly-switch button{padding:7px 13px;}}
 /* ---- 2026-11 追加：歌詞の折り返しの行を下げて、1行ずつ見分けやすくする ---- */
 .lyrics .stanza .ln{display:block;padding-left:1.2em;text-indent:-1.2em;}
+@media(max-width:420px){#lyrics .ly-go{gap:10px;padding:16px 12px;}#lyrics .ly-go .tt{min-width:0;overflow-wrap:anywhere;}}
 </style>
 <!-- ---- 2026-11 追加：検索エンジン向けの名札（構造化データ・JSON-LD）。見た目には出ない。曲が出たら MusicRecording を足す ---- -->
 <script type="application/ld+json">
@@ -832,6 +835,42 @@ a:focus-visible,summary:focus-visible{outline:2px solid var(--brass);outline-off
     },
     "inLanguage": "ja"
    }
+  },
+  {
+   "@type": "MusicRecording",
+   "@id": "https://luminote-music.com/a-dancing-star-at-christmas/#recording",
+   "name": "星踊るクリスマス",
+   "alternateName": [
+    "A Dancing Star at Christmas"
+   ],
+   "byArtist": {
+    "@id": "https://luminote-music.com/#artist"
+   },
+   "isrcCode": "QT66W2648817",
+   "datePublished": "2026-12-07",
+   "duration": "PT4M27S",
+   "inLanguage": "ja",
+   "url": "https://luminote-music.com/a-dancing-star-at-christmas/",
+   "sameAs": [
+    "https://open.spotify.com/track/5YqfJAUEmULMst8KVYOc5j",
+    "https://music.apple.com/jp/album/6836198097?i=6836198098",
+    "https://music.youtube.com/watch?v=cvV8ysSmTMg",
+    "https://music.amazon.co.jp/albums/B0HS3LPV4X",
+    "https://music.line.me/webapp/album/mb0000000005ffa6b1",
+    "https://linkco.re/8ptEqdun"
+   ],
+   "recordingOf": {
+    "@type": "MusicComposition",
+    "name": "星踊るクリスマス",
+    "composer": {
+     "@id": "https://luminote-music.com/#creator"
+    },
+    "lyricist": {
+     "@id": "https://luminote-music.com/#creator"
+    },
+    "inLanguage": "ja"
+   },
+   "image": "https://luminote-music.com/img/a-dancing-star-at-christmas.jpg"
   }
  ]
 }
@@ -900,14 +939,14 @@ a:focus-visible,summary:focus-visible{outline:2px solid var(--brass);outline-off
       <div class="jacket-halo" aria-hidden="true"></div>
       <div class="jacket-ring" aria-hidden="true"></div>
       <div class="jacket-ring r2" aria-hidden="true"></div>
-      <div class="jacket" id="jacket"><img src="img/erumpe-stella.jpg" alt="弾ける衝動 ジャケット" width="1000" height="1000"></div>
+      <div class="jacket" id="jacket"><img src="img/a-dancing-star-at-christmas.jpg" alt="星踊るクリスマス ジャケット" width="3000" height="3000"></div>
     </div>
     <div class="rel-info">
       <div class="eyebrow">NEW SINGLE</div>
-      <h2 class="rel-title" id="rel-title" style="word-break:keep-all">弾ける衝動</h2>
-      <div class="rel-en">Erumpe, Stella!</div>
-      <div class="rel-artist"><b>Luminote</b> feat. GUMI &amp; 小春六花</div>
-      <div class="rel-date"><span class="d">2026.11.28</span><span class="t">配信中</span></div>
+      <h2 class="rel-title" id="rel-title" style="word-break:keep-all">星踊るクリスマス</h2>
+      <div class="rel-en">A Dancing Star at Christmas</div>
+      <div class="rel-artist"><b>Luminote</b> feat. GUMI</div>
+      <div class="rel-date"><span class="d">2026.12.07</span><span class="t">配信中</span></div>
 
       <div class="cd-label" id="cd-label">配信開始まで <span class="en-line">Release in</span></div>
       <div class="countdown" id="countdown" aria-live="off">
@@ -917,10 +956,9 @@ a:focus-visible,summary:focus-visible{outline:2px solid var(--brass);outline-off
         <div class="cd"><div class="n" data-k="s">--</div><div class="u">秒</div></div>
       </div>
 
-      <div class="cta" id="cta"></div>
+      <div class="cta" id="cta"><a class="btn" href="https://linkco.re/8ptEqdun" target="_blank" rel="noopener">♪ 聴く</a></div>
       <p class="rel-note" id="rel-note"></p>
-      <div class="dsp" id="dsp"></div>
-      <div class="rel-next"><span class="nx">NEXT</span><span class="nd">2026.12.07</span><b>星踊るクリスマス</b><i>A Dancing Star at Christmas</i></div>
+      <div class="dsp" id="dsp"><a href="https://open.spotify.com/track/5YqfJAUEmULMst8KVYOc5j" target="_blank" rel="noopener">Spotify</a><a href="https://music.apple.com/jp/album/6836198097?i=6836198098" target="_blank" rel="noopener">Apple Music</a><a href="https://music.youtube.com/watch?v=cvV8ysSmTMg" target="_blank" rel="noopener">YouTube Music</a><a href="https://music.amazon.co.jp/albums/B0HS3LPV4X" target="_blank" rel="noopener">Amazon Music</a><a href="https://music.line.me/webapp/album/mb0000000005ffa6b1" target="_blank" rel="noopener">LINE MUSIC</a></div>
     </div>
   </section>
 
@@ -929,6 +967,9 @@ a:focus-visible,summary:focus-visible{outline:2px solid var(--brass);outline-off
     <div class="eyebrow">LISTEN NOW</div>
     <div class="player">
       <iframe title="Spotify で Luminote を聴く" src="https://open.spotify.com/embed/artist/327m28B4SJFugxzg1RSynP?utm_source=generator&amp;theme=0" height="352" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    </div>
+    <div class="player player-track">
+      <iframe title="Spotify で 星踊るクリスマス を聴く" src="https://open.spotify.com/embed/track/5YqfJAUEmULMst8KVYOc5j?utm_source=generator&amp;theme=0" height="152" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
     </div>
     <div class="player player-track">
       <iframe title="Spotify で 弾ける衝動 を聴く" src="https://open.spotify.com/embed/track/5cfqGhe4Y5zC0FUIRdHmeE?utm_source=generator&amp;theme=0" height="152" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
@@ -951,11 +992,11 @@ a:focus-visible,summary:focus-visible{outline:2px solid var(--brass);outline-off
     <h2 class="sec">新着情報<span class="en">NEWS</span></h2>
     <div class="ornament" aria-hidden="true"><i></i></div>
     <ul class="news">
-      <li><time datetime="2026-11-28">2026.11.28</time><div>
+      <li><time datetime="2026-12-07">2026.12.07</time><div>
         <span class="tag rel">RELEASE</span>
-        <p class="jp">3作目「弾ける衝動」の配信が始まりました。4作目「星踊るクリスマス」は 12月7日（月）に配信します。</p>
-        <p class="en-line">"Erumpe, Stella!" is out now. "A Dancing Star at Christmas" follows on Dec 7.</p>
-        <a class="go" href="https://linkco.re/6aUCMCAZ" target="_blank" rel="noopener">Listen →</a>
+        <p class="jp">4作目「星踊るクリスマス」の配信が始まりました。</p>
+        <p class="en-line">My fourth single, "A Dancing Star at Christmas," is out now.</p>
+        <a class="go" href="https://linkco.re/8ptEqdun" target="_blank" rel="noopener">Listen →</a>
       </div></li>
       <li><time datetime="2026-11-21">2026.11.21</time><div>
         <span class="tag rel">RELEASE</span>
@@ -1016,6 +1057,11 @@ a:focus-visible,summary:focus-visible{outline:2px solid var(--brass);outline-off
 
   <!-- ═══ 歌詞（本文は曲のページへ移した・2026-11） ═══ -->
   <section id="lyrics" class="reveal">
+    <a class="ly-go" href="/a-dancing-star-at-christmas/#lyrics">
+      <span class="ic music" aria-hidden="true">♪</span>
+      <span class="tt">歌詞 <span class="tt-en">Lyrics</span><small style="word-break:keep-all">星踊るクリスマス (feat. GUMI)　／　<wbr>日本語</small></span>
+      <span class="ly-arrow" aria-hidden="true">→</span>
+    </a>
     <a class="ly-go" href="/erumpe-stella/#lyrics">
       <span class="ic music" aria-hidden="true">♪</span>
       <span class="tt">歌詞 <span class="tt-en">Lyrics</span><small style="word-break:keep-all">弾ける衝動 (feat. GUMI &amp; 小春六花)　／　<wbr>日本語・Romaji・English</small></span>
@@ -1059,6 +1105,12 @@ a:focus-visible,summary:focus-visible{outline:2px solid var(--brass);outline-off
         <h3><a href="/erumpe-stella/" style="color:inherit;text-decoration:none">弾ける衝動</a></h3>
         <div class="meta">Erumpe, Stella! ／ 2026.11.28 配信</div>
       </div>
+      <div class="slot reveal d4">
+        <a href="/a-dancing-star-at-christmas/" class="cover" style="display:block"><img src="/img/a-dancing-star-at-christmas.jpg" alt="星踊るクリスマス（曲のページへ）" loading="lazy"></a>
+        <div class="no">No. 04</div>
+        <h3><a href="/a-dancing-star-at-christmas/" style="color:inherit;text-decoration:none">星踊るクリスマス</a></h3>
+        <div class="meta">A Dancing Star at Christmas ／ 2026.12.07 配信</div>
+      </div>
     </div>
   </section>
 
@@ -1085,14 +1137,14 @@ a:focus-visible,summary:focus-visible{outline:2px solid var(--brass);outline-off
         <p>1歳からピアノを弾いてきた、作曲歴20年以上の職業作曲家です。全国規模の作曲コンテストで<b class="hl2">最優秀賞</b>、編曲賞、部門賞などを受賞し、10代から歌ものやBGMの委嘱作曲を続けてきました。これまでにゲーム・アニメの主題歌や劇中歌、ゲーム音楽、YouTuber・VTuber・アーティストへの楽曲提供、アーティスト自作曲の編曲やオーケストレーション、校歌の作詞・作曲を担当してきました。作家名を出さない形での楽曲提供（いわゆるゴーストライティング）も行ってきました。現在のお仕事は、すべてLuminoteの名前でお受けしています。作曲・編曲は150曲、採譜は200曲を超えます。</p>
         <p>得意とするのは、女性ボーカルのアニメソングやJ-POP、ゲームや映像の劇伴です。絶対音感を持ち、ピアノ講師として教えていた時期もあります。作詞から作曲・編曲・演奏・ミックス・マスタリングまでを一人で行い、そのまま配信できる音源に仕上げます。</p>
         <p>2026年、依頼ではなく作りたい音楽を自分の名前で届けるため、レーベル「POIKILIA」を立ち上げ、Luminoteとしての活動を始めました。現在はどの事務所にも所属せず、フリーで活動しています。<span class="pledge">Luminoteの曲は、詞もメロディもアレンジも、AIを使わずにすべて自分の手で書いています。</span></p>
-        <p><span id="pf-rel">1作目「藍色エクリプス」を10月23日に配信しました。11月21日には2作目「レインボー★ユニコーン♪」を、11月28日には3作目「弾ける衝動」を配信しました。</span>新曲は今後も随時発表していきます。歌い手さんやVTuber・VSingerの方、イラストレーターの方とも、これから交流を広げていきたいと思っています。</p>
+        <p><span id="pf-rel">1作目「藍色エクリプス」を10月23日に配信しました。11月21日には2作目「レインボー★ユニコーン♪」を、11月28日には3作目「弾ける衝動」を配信しました。12月7日には4作目「星踊るクリスマス」を配信しました。</span>新曲は今後も随時発表していきます。歌い手さんやVTuber・VSingerの方、イラストレーターの方とも、これから交流を広げていきたいと思っています。</p>
        </div>
        <div class="p-en" lang="en">
         <p class="lead">I'm Luminote — a lyricist, composer and arranger.</p>
         <p>I'm a professional composer with more than 20 years of composing, and I have played the piano since I was one. I won the <b class="hl2">grand prize</b>, an arrangement award and a category award, among others, at a nationwide composition contest, and I have been writing commissioned songs and background music since my teens. My work includes theme songs and insert songs for games and anime, game music, songs for YouTubers, VTubers and artists, arrangements and orchestrations of artists' own songs, and the lyrics and music of a school song. I have also written music released without my name (so-called ghostwriting). Today, I take on all work under the name Luminote. I have composed and arranged more than 150 songs and transcribed more than 200.</p>
         <p>My specialties are anime songs and J-pop for female vocalists, and scores for games and film. I have absolute pitch, and I have also taught piano. I handle everything myself — lyrics, composition, arrangement, performance, mixing and mastering — and deliver tracks that are ready for release.</p>
         <p>In 2026, I launched the label POIKILIA and began working as Luminote, to release the music I truly want to make — not commissions — under my own name. I'm not signed to any agency and work independently.<span class="pledge">Luminote's songs — lyrics, melodies and arrangements — are all written by hand, without AI.</span></p>
-        <p>My first single, "Indigo Eclipse," came out on October 23. My second, "Rainbow Unicorn," came out on November 21, and my third, "Erumpe, Stella!," on November 28. More new songs are on the way. I'd love to connect with singers, VTubers, VSingers and illustrators.</p>
+        <p>My first single, "Indigo Eclipse," came out on October 23. My second, "Rainbow Unicorn," came out on November 21, and my third, "Erumpe, Stella!," on November 28. My fourth single, "A Dancing Star at Christmas," came out on December 7. More new songs are on the way. I'd love to connect with singers, VTubers, VSingers and illustrators.</p>
        </div>
       </div>
     </div>
@@ -1109,7 +1161,7 @@ a:focus-visible,summary:focus-visible{outline:2px solid var(--brass);outline-off
     <div class="v-ja">
       <p class="v-intro">Luminote の歌は、歌声合成ソフト「Synthesizer V」の歌い手たちが歌っています。</p>
       <div class="voices">
-        <div class="v-card"><h3>GUMI</h3><p>Luminote のメインボーカル。「藍色エクリプス」「レインボー★ユニコーン♪」「弾ける衝動」を歌っています。</p></div>
+        <div class="v-card"><h3>GUMI</h3><p>Luminote のメインボーカル。「藍色エクリプス」「レインボー★ユニコーン♪」「弾ける衝動」「星踊るクリスマス」を歌っています。</p></div>
         <div class="v-card"><h3>小春六花</h3><p>「レインボー★ユニコーン♪」で GUMI と一緒に歌い、「弾ける衝動」ではハモリを担当しています。</p></div>
       </div>
       <p class="v-note">Synthesizer V は歌声を合成するソフトで、AI が曲や歌詞を作る「生成型」の作曲ツールではありません。歌詞と音符は、私が鍵盤で演奏しています。</p>
@@ -1118,7 +1170,7 @@ a:focus-visible,summary:focus-visible{outline:2px solid var(--brass);outline-off
     <div class="v-en" lang="en">
       <p class="v-intro">Luminote's songs are sung by the voices of the singing synthesizer Synthesizer V.</p>
       <div class="voices">
-        <div class="v-card"><h3>GUMI</h3><p>Luminote's lead vocalist, singing "Indigo Eclipse," "Rainbow Unicorn" and "Erumpe, Stella!"</p></div>
+        <div class="v-card"><h3>GUMI</h3><p>Luminote's lead vocalist, singing "Indigo Eclipse," "Rainbow Unicorn," "Erumpe, Stella!" and "A Dancing Star at Christmas."</p></div>
         <div class="v-card"><h3>Koharu Rikka</h3><p>Sings alongside GUMI on "Rainbow Unicorn" and adds the harmonies on "Erumpe, Stella!"</p></div>
       </div>
       <p class="v-note">Synthesizer V is a singing voice synthesizer — not a generative AI tool that writes songs or lyrics. I play every lyric and note myself on the keyboard.</p>
@@ -1495,18 +1547,17 @@ a:focus-visible,summary:focus-visible{outline:2px solid var(--brass);outline-off
    ここだけ書き換えれば、予約・配信の表示が切り替わる
    ========================================================= */
 var RELEASE = {
-  // 3曲目「弾ける衝動」（2026-11-28 配信。第32版で各配信先と LinkCore を入れた）
-  presaveStart: '2026-11-21T00:00:00+09:00',   // この日から「配信します」の表示（予約リンクがあれば presaveUrl に入れる）
-  releaseAt:    '2026-11-28T00:00:00+09:00',   // 配信開始
-  presaveUrl:   '',                            // 予約リンク（配信開始後は使わない）
+  presaveStart: '2026-12-07T00:00:00+09:00',
+  releaseAt: '2026-12-07T00:00:00+09:00',
+  presaveUrl: '',
   dsp: [
-    {name:'Spotify',       url:'https://open.spotify.com/track/5cfqGhe4Y5zC0FUIRdHmeE'},
-    {name:'Apple Music',   url:'https://music.apple.com/jp/album/6833484800?i=6833484806'},
-    {name:'YouTube Music', url:'https://music.youtube.com/watch?v=BvV5qEX3qiI'},
-    {name:'Amazon Music',  url:'https://music.amazon.co.jp/albums/B0HR9S2QZB'},
-    {name:'LINE MUSIC',    url:'https://music.line.me/webapp/track/mt0000000028290af0'}
+    {name: 'Spotify', url: 'https://open.spotify.com/track/5YqfJAUEmULMst8KVYOc5j'},
+    {name: 'Apple Music', url: 'https://music.apple.com/jp/album/6836198097?i=6836198098'},
+    {name: 'YouTube Music', url: 'https://music.youtube.com/watch?v=cvV8ysSmTMg'},
+    {name: 'Amazon Music', url: 'https://music.amazon.co.jp/albums/B0HS3LPV4X'},
+    {name: 'LINE MUSIC', url: 'https://music.line.me/webapp/album/mb0000000005ffa6b1'}
   ],
-  listenUrl: 'https://linkco.re/6aUCMCAZ'   // 「♪ 聴く」ボタンの行き先（LinkCore）
+  listenUrl: 'https://linkco.re/8ptEqdun'
 };
 /* 2曲目「レインボー★ユニコーン♪」のリンク（2026-11-21 確認済み・控え）
    Spotify https://open.spotify.com/track/6tT9yYeVz3OPFnPnu45w9S
